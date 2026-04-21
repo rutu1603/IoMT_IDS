@@ -1,0 +1,31 @@
+{
+    "timestamp": "2026-04-20 22:30:36",
+    "status": "Anomalous",
+    "detection_stage": "deep_analysis",
+    "severity": "Low",
+    "score": -0.0253,
+    "threat_type": "Traffic pattern outside normal baseline",
+    "src_ip": "127.0.0.1",
+    "dst_ip": "127.0.0.1",
+    "src_port": "1883",
+    "dst_port": "55450",
+    "protocol": "TCP",
+    "readable": {
+        "bandwidth": "18 B/s",
+        "duration": "5.00 s",
+        "packet_rate": "0.4 pps",
+        "total_packets": 2,
+        "total_bytes": 92
+    },
+    "features": {
+        "flow_duration": 5.0,
+        "total_packets": 2,
+        "total_bytes": 92,
+        "packets_per_sec": 0.4,
+        "bytes_per_sec": 18.4,
+        "syn_count": 0,
+        "ack_count": 2,
+        "fin_count": 0,
+        "rst_count": 0
+    }
+}
